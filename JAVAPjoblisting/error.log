@@ -1,0 +1,85 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example:JAVAPjoblisting >---------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.5:run (default-cli) > test-compile @ JAVAPjoblisting >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ JAVAPjoblisting ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ JAVAPjoblisting ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ JAVAPjoblisting ---
+[INFO] skip non existing resourceDirectory D:\VIsual studio project\JAVA Spring\JAVAPjoblisting\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ JAVAPjoblisting ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.5:run (default-cli) < test-compile @ JAVAPjoblisting <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.5:run (default-cli) @ JAVAPjoblisting ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-04-01T23:06:32.376+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] c.e.J.JavaPjoblistingApplication         : Starting JavaPjoblistingApplication using Java 23.0.1 with PID 20312 (D:\VIsual studio project\JAVA Spring\JAVAPjoblisting\target\classes started by HELLO in D:\VIsual studio project\JAVA Spring\JAVAPjoblisting)
+2026-04-01T23:06:32.379+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] c.e.J.JavaPjoblistingApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-04-01T23:06:33.204+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2026-04-01T23:06:33.254+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 1 MongoDB repository interface.
+2026-04-01T23:06:33.691+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-01T23:06:33.705+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-01T23:06:33.706+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-01T23:06:33.761+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1304 ms
+2026-04-01T23:06:34.113+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync", "version": "5.6.4"}, "os": {"type": "Windows", "name": "Windows 11", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/23.0.1+11-39"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=MongoCredential{mechanism=null, userName='tanujraghuwanshi92_db_user', source='admin', password=<hidden>, mechanismProperties=<hidden>}, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@45e6d1e0, com.mongodb.Jep395RecordCodecProvider@61db86bf, com.mongodb.KotlinCodecProvider@4da1f38a, EnumCodecProvider{}]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvHost=javaproject1.z0psdsb.mongodb.net, srvServiceName=mongodb, mode=MULTIPLE, requiredClusterType=REPLICA_SET, requiredReplicaSetName='atlas-3qe4bp-shard-0', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=true, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=UNSPECIFIED, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}
+2026-04-01T23:06:34.169+05:30  INFO 20312 --- [JAVAPjoblisting] [dsb.mongodb.net] org.mongodb.driver.cluster               : Adding discovered server ac-8nmcg6y-shard-00-02.z0psdsb.mongodb.net:27017 to client view of cluster
+2026-04-01T23:06:34.207+05:30  INFO 20312 --- [JAVAPjoblisting] [dsb.mongodb.net] org.mongodb.driver.cluster               : Adding discovered server ac-8nmcg6y-shard-00-00.z0psdsb.mongodb.net:27017 to client view of cluster
+2026-04-01T23:06:34.208+05:30  INFO 20312 --- [JAVAPjoblisting] [dsb.mongodb.net] org.mongodb.driver.cluster               : Adding discovered server ac-8nmcg6y-shard-00-01.z0psdsb.mongodb.net:27017 to client view of cluster
+2026-04-01T23:06:34.448+05:30  WARN 20312 --- [JAVAPjoblisting] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'postController': Unsatisfied dependency expressed through field 'mongoClient': No qualifying bean of type 'com.mongodb.client.MongoClient' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-04-01T23:06:34.452+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-04-01T23:06:34.472+05:30  INFO 20312 --- [JAVAPjoblisting] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-01T23:06:34.496+05:30 ERROR 20312 --- [JAVAPjoblisting] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field mongoClient in com.example.JAVAPjoblisting.controller.PostController required a bean of type 'com.mongodb.client.MongoClient' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'com.mongodb.client.MongoClient' in your configuration.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.918 s
+[INFO] Finished at: 2026-04-01T23:06:35+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.0.5:run (default-cli) on project JAVAPjoblisting: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
